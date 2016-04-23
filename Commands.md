@@ -11,20 +11,20 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Destroy](#shop-destroy) - destroys a shop
 * [Browse](#shop-browse) - browses a shop
 * [Item Create](#shop-item-create) - creates an item in a shop
-* [Item Destroy](#shop-item-destroy)* - destroys an item in a shop
-* [Item Add](#shop-item-add)* - stocks an item in a shop
-* [Item Remove](#shop-item-remove)* - unstocks an item from a shop
-* [Item Set](#shop-item-set)* - sets various attributes of items in a shop
-* [Item Buy](#shop-item-buy)* - buys an item from a shop
-* [Item Sell](#shop-item-sell)* - sells an item from a shop
-* [Manager Add](#shop-manager-add)* - adds a manager to a shop
-* [Manager Remove](#shop-manager-remove)* - removes a manager from a shop
-* [Set Name](#shop-set-name)* - sets the name of a shop
-* [Set Owner](#shop-set-owner)* - sets the owner of a shop
-* [Set Type](#shop-set-type)* - sets the type of a shop
+* [Item Destroy](#shop-item-destroy-)* - destroys an item in a shop
+* [Item Add](#shop-item-add-)* - stocks an item in a shop
+* [Item Remove](#shop-item-remove-)* - unstocks an item from a shop
+* [Item Set](#shop-item-set-)* - sets various attributes of items in a shop
+* [Item Buy](#shop-item-buy-)* - buys an item from a shop
+* [Item Sell](#shop-item-sell-)* - sells an item from a shop
+* [Manager Add](#shop-manager-add-)* - adds a manager to a shop
+* [Manager Remove](#shop-manager-remove-)* - removes a manager from a shop
+* [Set Name](#shop-set-name-)* - sets the name of a shop
+* [Set Owner](#shop-set-owner-)* - sets the owner of a shop
+* [Set Type](#shop-set-type-)* - sets the type of a shop
 * [Set Unlimited](#shop-set-unlimited) - sets a shop to have unlimited money or stock
-* [Balance Withdraw](#shop-balance-withdraw)* - withdraws funds from a shop
-* [Balance Deposit](#shop-balance-deposit)* - deposits funds to a shop
+* [Balance Withdraw](#shop-balance-withdraw-)* - withdraws funds from a shop
+* [Balance Deposit](#shop-balance-deposit-)* - deposits funds to a shop
 
 ##/shop
 **`/shop`**
