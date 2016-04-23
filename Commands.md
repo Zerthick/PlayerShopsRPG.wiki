@@ -32,9 +32,9 @@ You can find the permission nodes for these commands as well a permission nodes 
 Returns some basic info about PlayerShopsRPG.
 
 ##/shop select
-**`/shop select [rectangular|clear]`**
+**`/shop select [cuboid|clear]`**
 
-Selects a region to create a shop, you can optionally specify a selection type, currently only `rectangular` region selections are supported otherwise select with default to `rectangular`.  You can also clear your selection by executing `/shop select clear`.
+Selects a region to create a shop, you can optionally specify a selection type, currently only `cuboid` region selections are supported otherwise select with default to `cuboid`.  You can also clear your selection by executing `/shop select clear`.
 
 ##/shop create
 **`/shop create <ShopName>`**
