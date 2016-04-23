@@ -1,3 +1,108 @@
-Commands in PlayerShopRPG come in two varieties, those that are executed directly by the player, and those that a executed indirectly via a text-click action.  Commands prefixed by a * are executed indirectly. ***Note:*** even if a command is executed indirectly by a player they **still need the permission node for it!** 
+Commands in PlayerShopRPG come in two varieties, those that are executed directly by the player, and those that a executed indirectly via a text-click action. Commands suffixed by a * are executed indirectly. ***Note:*** even if a command is executed indirectly by a player they **still need the permission node for it!**
 
-You can find the permission nodes for these commands as well a permission nodes for other aspects of PlayerShopsRPG here.
+With the exception of the `/shop`, `/shop select`, and `/shop create` commands, you *must* execute commands within the region of the shop you want to affect. 
+
+You can find the permission nodes for these commands as well a permission nodes for other aspects of PlayerShopsRPG [Here](https://github.com/Zerthick/PlayerShopsRPG/wiki/Permissions).
+
+##/shop
+**`/shop`**
+
+Returns some basic info about PlayerShopsRPG.
+
+##/shop select
+**`/shop select [rectangular|clear]`**
+
+Selects a region to create a shop, you can optionally specify a selection type, currently only `rectangular` region selections are supported otherwise select with default to `rectangular`.  You can also clear your selection by executing `/shop select clear`.
+
+##/shop create
+**`/shop create <ShopName>`**
+
+Creates a shop with the given `ShopName` in a previously selected region.  Shop names may contain spaces.
+
+##/shop destroy
+**`/shop destroy`**
+
+Destroys the shop you are currently standing in.  Careful with this one, there are no undos!
+
+##/shop browse
+**`/shop browse [owner|manager]`**
+
+Displays the contents of the shop, you can optionally specify `owner` or `manager` to jump to their appropriate tabs, assuming you have the proper permissions.
+
+##/shop item create
+**`/shop item create`**
+
+"Creates" the item held in your hand in the shop, allowing it to be bought and sold
+
+##/shop item destroy *
+**`/shop item destroy <index>`**
+
+"Destroys" the item at shop index `index`, preventing it from being bought or sold. This destroys the stock of the item as well so be sure to remove it if you don't want it gone!
+
+##/shop item add
+**`/shop item add`**
+
+Stocks the item in your hand to the shop, removing it from your inventory and placing it in the shop's inventory.
+
+##/shop item remove *
+**`/shop item remove <index> <amount>`**
+
+Unstocks `amount` of item at shop index `index`, removing it from the shop's inventory and placing it in yours.
+
+##/shop item set *
+**`/shop item set <max|buy|sell> <index> <amount>`**
+
+Sets attributes of item at shop index `index` such at buy/sell prices and max amount the shop will hold.
+
+##/shop item buy *
+**`/shop item buy <index> <amount>`**
+
+Buys `amount` of item at shop index `index` from the shop.
+
+##/shop item sell *
+**`/shop item sell <index> <amount>`**
+
+Sells `amount` of item at shop index `index` to the shop.
+
+##/shop manager add *
+**`/shop manager add <player>`**
+
+Adds `player` as a manager of the shop. Managers can stock and unstock items, as well as set item attributes such as buy/sell prices and the max amount the shop will hold.  They **cannot** create or destroy items.
+
+##/shop manager remove *
+**`/shop manager remove <player>`**
+
+Removes `player` as a manager of the shop.
+
+##/shop set name *
+**`/shop set name <name>`**
+
+Changes the name of the shop to `name`.
+
+##/shop set owner *
+**`/shop set owner <player>`**
+
+Changes the owner of the shop to `player`.
+
+##/shop set type
+**`/shop set type <type>`**
+
+Changes the shop type to `type`. You can also set the type to `none` to remove the shop type.  You can read more about shop types Here.
+
+##/shop set unlimited
+**`/shop set unlimited <money|stock> <true|false>`**
+
+Sets the shop to have unlimited money or stock.  Great for creating server/admin shops!
+
+##/shop balance withdraw *
+**`/shop balance withdraw <amount>`**
+
+Transfers `amount` of currency from the shop's account to yours.
+
+##/shop balance deposit *
+**`/shop balance deposit <amount>`**
+
+Transfers `amount` of currency to shop's account from yours.
+
+
+
