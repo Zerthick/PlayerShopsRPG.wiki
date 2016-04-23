@@ -1,3 +1,3 @@
-Commands in PlayerShopRPG come in two varieties, those that are executed directly by the player, and those that a executed indirectly via a text-click action.  Commands prefixed by a `*` are executed indirectly. ***Note:*** even if a command is executed indirectly by a player they **still need the permission node for it!** 
+Commands in PlayerShopRPG come in two varieties, those that are executed directly by the player, and those that a executed indirectly via a text-click action.  Commands prefixed by a * are executed indirectly. ***Note:*** even if a command is executed indirectly by a player they **still need the permission node for it!** 
 
 You can find the permission nodes for these commands as well a permission nodes for other aspects of PlayerShopsRPG here.
