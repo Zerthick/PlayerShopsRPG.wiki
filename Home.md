@@ -1,6 +1,9 @@
-#PlayerShopsRPG Wiki
+#Welcome to the PlayerShopsRPG wiki!
 
-Welcome to the PlayerShopsRPG wiki!  
+Here you will find basic documentation and how-tos for PlayerShopsRPG!
+
+##Quick Navigation
+* [QuickStart](https://github.com/Zerthick/PlayerShopsRPG/wiki/QuickStart) - go here to learn how to create your first shop!  
 
 
  
