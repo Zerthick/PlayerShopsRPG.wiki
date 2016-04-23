@@ -54,7 +54,7 @@ Displays the contents of the shop, you can optionally specify `owner` or `manage
 ##/shop item create
 **`/shop item create`**
 
-"Creates" the item held in your hand in the shop, allowing it to be bought and sold
+"Creates" the item held in your hand in the shop, allowing it to be bought and sold.
 
 ##/shop item destroy *
 **`/shop item destroy <index>`**
