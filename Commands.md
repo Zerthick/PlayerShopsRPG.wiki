@@ -12,7 +12,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Browse](#shop-browse) - browses a shop
 * [Item Create](#shop-item-create) - creates an item in a shop
 * [Item Destroy](#shop-item-destroy-)* - destroys an item in a shop
-* [Item Add](#shop-item-add-)* - stocks an item in a shop
+* [Item Add](#shop-item-add) - stocks an item in a shop
 * [Item Remove](#shop-item-remove-)* - unstocks an item from a shop
 * [Item Set](#shop-item-set-)* - sets various attributes of items in a shop
 * [Item Buy](#shop-item-buy-)* - buys an item from a shop
