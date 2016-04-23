@@ -21,7 +21,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Manager Remove](#shop-manager-remove-)* - removes a manager from a shop
 * [Set Name](#shop-set-name-)* - sets the name of a shop
 * [Set Owner](#shop-set-owner-)* - sets the owner of a shop
-* [Set Type](#shop-set-type-)* - sets the type of a shop
+* [Set Type](#shop-set-type) - sets the type of a shop
 * [Set Unlimited](#shop-set-unlimited) - sets a shop to have unlimited money or stock
 * [Balance Withdraw](#shop-balance-withdraw-)* - withdraws funds from a shop
 * [Balance Deposit](#shop-balance-deposit-)* - deposits funds to a shop
