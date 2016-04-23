@@ -109,7 +109,7 @@ Changes the owner of the shop to `player`.
 ##/shop set type
 **`/shop set type <type>`**
 
-Changes the shop type to `type`. You can also set the type to `none` to remove the shop type.  You can read more about shop types Here.
+Changes the shop type to `type`. You can also set the type to `none` to remove the shop type.  You can read more about shop types [Here](https://github.com/Zerthick/PlayerShopsRPG/wiki/Shop-Types).
 
 ##/shop set unlimited
 **`/shop set unlimited <money|stock> <true|false>`**
