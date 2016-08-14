@@ -10,6 +10,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Create](#shop-create) - creates a shop from a selected region
 * [Destroy](#shop-destroy) - destroys a shop
 * [Browse](#shop-browse) - browses a shop
+* [Buy](#shop-buy) - purchases a shop
 * [Item Create](#shop-item-create) - creates an item in a shop
 * [Item Destroy](#shop-item-destroy-)* - destroys an item in a shop
 * [Item Add](#shop-item-add) - stocks an item in a shop
@@ -22,6 +23,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Set Name](#shop-set-name-)* - sets the name of a shop
 * [Set Owner](#shop-set-owner-)* - sets the owner of a shop
 * [Set Type](#shop-set-type) - sets the type of a shop
+* [Set Price](#shop-set-price)* - sets the purchase price of a shop
 * [Set Unlimited](#shop-set-unlimited) - sets a shop to have unlimited money or stock
 * [Balance Withdraw](#shop-balance-withdraw-)* - withdraws funds from a shop
 * [Balance Deposit](#shop-balance-deposit-)* - deposits funds to a shop
@@ -50,6 +52,11 @@ Destroys the shop you are currently standing in.  Careful with this one, there a
 **`/shop browse [owner|manager]`**
 
 Displays the contents of the shop, you can optionally specify `owner` or `manager` to jump to their appropriate tabs, assuming you have the proper permissions.
+
+##/shop buy
+**`/shop buy`**
+
+Purchases the shop you are currently standing in if it is for sale.
 
 ##/shop item create
 **`/shop item create`**
@@ -110,6 +117,11 @@ Changes the owner of the shop to `player`.
 **`/shop set type <type>`**
 
 Changes the shop type to `type`. You can also set the type to `none` to remove the shop type.  You can read more about shop types [Here](https://github.com/Zerthick/PlayerShopsRPG/wiki/Shop-Types).
+
+##/shop set price *
+**`/shop set price <price>`**
+
+Sets the price at which other players can purchase the shop.  You can also set the price to `-1` to cancel selling the shop.
 
 ##/shop set unlimited
 **`/shop set unlimited <money|stock> <true|false>`**
