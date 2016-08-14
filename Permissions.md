@@ -18,6 +18,7 @@
 | /shop set name | playershopsrpg.command.set.name |
 | /shop set owner | playershopsrpg.command.set.owner |
 | /shop set type | playershopsrpg.command.set.type |
+| /shop set price | plaeryshopsrpg.command.set.price |
 | /shop set unlimited | playershopsrpg.command.set.unlimited |
 | /shop balance withdraw | playershopsrpg.command.balance.withdraw |
 | /shop balance deposit | playershopsrpg.command.balance.deposit |
