@@ -24,6 +24,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Set Owner](#shop-set-owner-)* - sets the owner of a shop
 * [Set Type](#shop-set-type) - sets the type of a shop
 * [Set Price](#shop-set-price-)* - sets the purchase price of a shop
+* [Set Rent](#shop-set-rent-)* - sets the hourly rent of a shop
 * [Set Unlimited](#shop-set-unlimited) - sets a shop to have unlimited money or stock
 * [Balance Withdraw](#shop-balance-withdraw-)* - withdraws funds from a shop
 * [Balance Deposit](#shop-balance-deposit-)* - deposits funds to a shop
@@ -122,6 +123,11 @@ Changes the shop type to `type`. You can also set the type to `none` to remove t
 **`/shop set price <price>`**
 
 Sets the price at which other players can purchase the shop.  You can also set the price to `-1` to cancel selling the shop.
+
+##/shop set rent *
+**`/shop set rent <rent>`**
+
+Sets the price at which other players can rent the shop at an hourly rate.  You can also set the price to `-1` to cancel renting the shop.
 
 ##/shop set unlimited
 **`/shop set unlimited <money|stock> <true|false>`**
