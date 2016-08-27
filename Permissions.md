@@ -7,6 +7,7 @@
 | /shop destroy | playershopsrpg.command.destroy |
 | /shop browse | playershopsrpg.command.browse |
 | /shop buy | playershopsrpg.command.buy |
+| /shop rent | playershopsrpg.command.rent |
 | /shop item create | playershopsrpg.command.item.create |
 | /shop item destroy | playershopsrpg.command.item.destroy |
 | /shop item add | playershopsrpg.command.item.add |
