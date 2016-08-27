@@ -11,6 +11,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Destroy](#shop-destroy) - destroys a shop
 * [Browse](#shop-browse) - browses a shop
 * [Buy](#shop-buy) - purchases a shop
+* [Rent](#shop-rent) - rents a shop
 * [Item Create](#shop-item-create) - creates an item in a shop
 * [Item Destroy](#shop-item-destroy-)* - destroys an item in a shop
 * [Item Add](#shop-item-add) - stocks an item in a shop
@@ -58,6 +59,11 @@ Displays the contents of the shop, you can optionally specify `owner` or `manage
 **`/shop buy`**
 
 Purchases the shop you are currently standing in if it is for sale.
+
+##/shop rent
+**`/shop rent <amount>`**
+
+Rents the shop you are currently standing in for the number of hours equal to `amount` divided by the shop hourly rate.  If you are already currently renting the shop, your rent duration will instead be extended.
 
 ##/shop item create
 **`/shop item create`**
