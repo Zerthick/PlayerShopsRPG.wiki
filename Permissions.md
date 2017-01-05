@@ -2,29 +2,29 @@
 
 |Command|Permission|
 |--:|:--|
-| /shop select | playershopsrpg.command.select |
-| /shop create | playershopsrpg.command.create |
-| /shop destroy | playershopsrpg.command.destroy |
-| /shop browse | playershopsrpg.command.browse |
-| /shop buy | playershopsrpg.command.buy |
-| /shop rent | playershopsrpg.command.rent |
-| /shop item create | playershopsrpg.command.item.create |
-| /shop item destroy | playershopsrpg.command.item.destroy |
-| /shop item add | playershopsrpg.command.item.add |
-| /shop item remove | playershopsrpg.command.item.remove |
-| /shop item set | playershopsrpg.command.item.set |
-| /shop item buy | playershopsrpg.command.item.buy |
-| /shop item sell | playershopsrpg.command.item.sell |
-| /shop manager add | playershopsrpg.command.manager.add |
-| /shop manager remove | playershopsrpg.command.manager.remove |
-| /shop set name | playershopsrpg.command.set.name |
-| /shop set owner | playershopsrpg.command.set.owner |
-| /shop set type | playershopsrpg.command.set.type |
-| /shop set price | playershopsrpg.command.set.price |
-| /shop set rent | playershopsrpg.command.set.rent |
-| /shop set unlimited | playershopsrpg.command.set.unlimited |
-| /shop balance withdraw | playershopsrpg.command.balance.withdraw |
-| /shop balance deposit | playershopsrpg.command.balance.deposit |
+| /shop select | playershopsrpg.commands.select |
+| /shop create | playershopsrpg.commands.create |
+| /shop destroy | playershopsrpg.commands.destroy |
+| /shop browse | playershopsrpg.commands.browse |
+| /shop buy | playershopsrpg.commands.buy |
+| /shop rent | playershopsrpg.commands.rent |
+| /shop item create | playershopsrpg.commands.item.create |
+| /shop item destroy | playershopsrpg.commands.item.destroy |
+| /shop item add | playershopsrpg.commands.item.add |
+| /shop item remove | playershopsrpg.commands.item.remove |
+| /shop item set | playershopsrpg.commands.item.set |
+| /shop item buy | playershopsrpg.commands.item.buy |
+| /shop item sell | playershopsrpg.commands.item.sell |
+| /shop manager add | playershopsrpg.commands.manager.add |
+| /shop manager remove | playershopsrpg.commands.manager.remove |
+| /shop set name | playershopsrpg.commands.set.name |
+| /shop set owner | playershopsrpg.commands.set.owner |
+| /shop set type | playershopsrpg.commands.set.type |
+| /shop set price | playershopsrpg.commands.set.price |
+| /shop set rent | playershopsrpg.commands.set.rent |
+| /shop set unlimited | playershopsrpg.commands.set.unlimited |
+| /shop balance withdraw | playershopsrpg.commands.balance.withdraw |
+| /shop balance deposit | playershopsrpg.commands.balance.deposit |
 
 ##Bypass Permissions
 
