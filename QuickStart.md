@@ -1,4 +1,4 @@
-#Creating A Shop
+# Creating A Shop
 
 1. `/shop select` to select the region to create the shop
 2. `/shop create My Wonderful QuickStart Shop` to create a shop named *My Wonderful QuickStart Shop*
