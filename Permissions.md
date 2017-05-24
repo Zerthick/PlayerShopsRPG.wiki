@@ -1,4 +1,4 @@
-##Command Permissions:
+## Command Permissions:
 
 |Command|Permission|
 |--:|:--|
@@ -26,7 +26,7 @@
 | /shop balance withdraw | playershopsrpg.commands.balance.withdraw |
 | /shop balance deposit | playershopsrpg.commands.balance.deposit |
 
-##Bypass Permissions
+## Bypass Permissions
 
 In addition to the above command permissions, PlayerShopsRPG also has two bypass permissions to allow server admins to bypass shop owner and manager checks.
 
