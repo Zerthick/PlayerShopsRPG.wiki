@@ -26,6 +26,7 @@ You can find the permission nodes for these commands as well a permission nodes 
 * [Set Type](#shop-set-type) - sets the type of a shop
 * [Set Price](#shop-set-price-)* - sets the purchase price of a shop
 * [Set Rent](#shop-set-rent-)* - sets the hourly rent of a shop
+* [Set Currency](#shop-set-currency) - sets the currency of a shop
 * [Set Unlimited](#shop-set-unlimited) - sets a shop to have unlimited money or stock
 * [Balance Withdraw](#shop-balance-withdraw-)* - withdraws funds from a shop
 * [Balance Deposit](#shop-balance-deposit-)* - deposits funds to a shop
@@ -118,7 +119,7 @@ Changes the name of the shop to `name`.
 ## /shop set owner *
 **`/shop set owner <player>`**
 
-Changes the owner of the shop to `player`.
+Changes the owner of the shop to `player`.  You can also set the owner to `none` to create an ownerless shop.  Great for creating server/admin shops!
 
 ## /shop set type
 **`/shop set type <type>`**
@@ -134,6 +135,11 @@ Sets the price at which other players can purchase the shop.  You can also set t
 **`/shop set rent <rent>`**
 
 Sets the price at which other players can rent the shop at an hourly rate.  You can also set the price to `-1` to cancel renting the shop.
+
+## /shop set currency *
+**`/shop set currency <currency>`**
+
+Sets the currency which the shop uses for prices and transactions.  You can also set the currency to `default` to use the default economy currency.
 
 ## /shop set unlimited
 **`/shop set unlimited <money|stock> <true|false>`**
