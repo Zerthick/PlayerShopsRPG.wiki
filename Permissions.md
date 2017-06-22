@@ -19,9 +19,11 @@
 | /shop manager remove | playershopsrpg.commands.manager.remove |
 | /shop set name | playershopsrpg.commands.set.name |
 | /shop set owner | playershopsrpg.commands.set.owner |
+| /shop set owner none | playershopsrpg.commands.set.ownernone |
 | /shop set type | playershopsrpg.commands.set.type |
 | /shop set price | playershopsrpg.commands.set.price |
 | /shop set rent | playershopsrpg.commands.set.rent |
+| /shop set currency | playershopsrpg.commands.set.currency |
 | /shop set unlimited | playershopsrpg.commands.set.unlimited |
 | /shop balance withdraw | playershopsrpg.commands.balance.withdraw |
 | /shop balance deposit | playershopsrpg.commands.balance.deposit |
