@@ -136,7 +136,7 @@ Sets the price at which other players can purchase the shop.  You can also set t
 
 Sets the price at which other players can rent the shop at an hourly rate.  You can also set the price to `-1` to cancel renting the shop.
 
-## /shop set currency *
+## /shop set currency
 **`/shop set currency <currency>`**
 
 Sets the currency which the shop uses for prices and transactions.  You can also set the currency to `default` to use the default economy currency.
